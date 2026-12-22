@@ -2,4 +2,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://editor.nonhyeonnight.xyz/sitemap.xml
+
 Sitemap: https://editor.nonhyeonnight.xyz/sitemap-pages.xml
